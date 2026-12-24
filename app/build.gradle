@@ -1,0 +1,8 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'com.cards.launcher'
+  compileSdk 34
+  defaultConfig { applicationId 'com.cards.launcher'; minSdk 26; targetSdk 34; versionCode 7; versionName '6.0' }
+  // مفتاح ثابت للتجربة حتى يُثبَّت التحديث فوق النسخة السابقة
+  signingConfigs { debug { storeFile file('debug.keystore'); storePassword 'android'; keyAlias 'androiddebugkey'; keyPassword 'android' } }
+}
